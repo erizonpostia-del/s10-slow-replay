@@ -1,0 +1,2817 @@
+{
+ "profiles": [
+  "load1",
+  "dusk2"
+ ],
+ "summary": {
+  "development": [
+   {
+    "n": 17,
+    "positive": 17,
+    "min": [
+     0.05001022,
+     -3.07e-05,
+     -0.0001605
+    ],
+    "max": [
+     0.05012339,
+     -9.71e-06,
+     -2.188e-05
+    ],
+    "max_abs_error": 0.00012339,
+    "peak_tilt_deg": 0.23326907,
+    "max_stop_m": 0.01045394,
+    "max_stop_rad": 0.0005748
+   },
+   {
+    "n": 17,
+    "positive": 17,
+    "min": [
+     -0.00219541,
+     0.04840232,
+     -0.00748971
+    ],
+    "max": [
+     0.00496913,
+     0.05163924,
+     0.00527891
+    ],
+    "max_abs_error": 0.00163924,
+    "peak_tilt_deg": 1.91719343,
+    "max_stop_m": 0.0183855,
+    "max_stop_rad": 0.05486241
+   },
+   {
+    "n": 17,
+    "positive": 17,
+    "min": [
+     -0.00259165,
+     -0.00946052,
+     0.04912633
+    ],
+    "max": [
+     0.00336747,
+     0.01002199,
+     0.05510288
+    ],
+    "max_abs_error": 0.00510288,
+    "peak_tilt_deg": 1.19802298,
+    "max_stop_m": 0.0062406,
+    "max_stop_rad": 0.02750589
+   }
+  ],
+  "mixed": [
+   {
+    "n": 32,
+    "positive": 32,
+    "min": [
+     0.05000826,
+     -2.665e-05,
+     -0.00014856
+    ],
+    "max": [
+     0.05013613,
+     -7.5e-07,
+     -2.389e-05
+    ],
+    "max_abs_error": 0.00013613,
+    "peak_tilt_deg": 0.25999911,
+    "max_stop_m": 0.01089011,
+    "max_stop_rad": 0.00067746
+   },
+   {
+    "n": 32,
+    "positive": 32,
+    "min": [
+     -0.00454196,
+     0.04305949,
+     -0.01383719
+    ],
+    "max": [
+     0.00336049,
+     0.05809639,
+     0.01102986
+    ],
+    "max_abs_error": 0.00809639,
+    "peak_tilt_deg": 2.12361707,
+    "max_stop_m": 0.02565066,
+    "max_stop_rad": 0.07489035
+   },
+   {
+    "n": 32,
+    "positive": 32,
+    "min": [
+     -0.00433476,
+     -0.0124572,
+     0.04971986
+    ],
+    "max": [
+     0.00408253,
+     0.00738742,
+     0.05563872
+    ],
+    "max_abs_error": 0.00563872,
+    "peak_tilt_deg": 1.38651481,
+    "max_stop_m": 0.0107872,
+    "max_stop_rad": 0.02684381
+   }
+  ]
+ },
+ "rows": [
+  {
+   "index": 0,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    0,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008525,
+      -2.161e-05,
+      -0.00013285
+     ],
+     "tilt_deg": 0.21302761,
+     "peak_Nm": 8.69790067,
+     "rms_max_Nm": 4.60052509,
+     "load_Nm2": 74.71126781,
+     "xy_after_stop_m": 0.00996732,
+     "yaw_after_stop_rad": 0.00046751,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00081162,
+      0.0508877,
+      0.00183348
+     ],
+     "tilt_deg": 1.702344,
+     "peak_Nm": 23.21831908,
+     "rms_max_Nm": 4.31955162,
+     "load_Nm2": 125.23055727,
+     "xy_after_stop_m": 0.00856137,
+     "yaw_after_stop_rad": 0.01972927,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.001808,
+      -0.00146095,
+      0.05166098
+     ],
+     "tilt_deg": 1.06374255,
+     "peak_Nm": 16.96521445,
+     "rms_max_Nm": 2.90988813,
+     "load_Nm2": 59.23377775,
+     "xy_after_stop_m": 0.00225287,
+     "yaw_after_stop_rad": 0.02207751,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "case": [
+    0.0,
+    0.72,
+    0.0,
+    1,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05012339,
+      -1.79e-05,
+      -2.188e-05
+     ],
+     "tilt_deg": 0.20654841,
+     "peak_Nm": 8.57075694,
+     "rms_max_Nm": 4.77286918,
+     "load_Nm2": 77.79917858,
+     "xy_after_stop_m": 0.01003772,
+     "yaw_after_stop_rad": 0.0005421,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00496913,
+      0.0491023,
+      0.00076613
+     ],
+     "tilt_deg": 1.61615207,
+     "peak_Nm": 23.11059225,
+     "rms_max_Nm": 4.26989095,
+     "load_Nm2": 116.70929639,
+     "xy_after_stop_m": 0.01129288,
+     "yaw_after_stop_rad": 0.02151611,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00240785,
+      0.00078723,
+      0.05232204
+     ],
+     "tilt_deg": 1.09163748,
+     "peak_Nm": 16.22066126,
+     "rms_max_Nm": 2.92842476,
+     "load_Nm2": 60.36404459,
+     "xy_after_stop_m": 0.00221618,
+     "yaw_after_stop_rad": 0.01960907,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "case": [
+    0.0,
+    1.3,
+    0.0,
+    0,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05001022,
+      -9.71e-06,
+      -9.217e-05
+     ],
+     "tilt_deg": 0.20689396,
+     "peak_Nm": 9.00432697,
+     "rms_max_Nm": 4.57624777,
+     "load_Nm2": 72.66171489,
+     "xy_after_stop_m": 0.00997216,
+     "yaw_after_stop_rad": 0.00051148,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00219541,
+      0.05111871,
+      0.00440369
+     ],
+     "tilt_deg": 1.89465754,
+     "peak_Nm": 22.20572287,
+     "rms_max_Nm": 4.69806727,
+     "load_Nm2": 134.65282893,
+     "xy_after_stop_m": 0.00514069,
+     "yaw_after_stop_rad": 0.02007581,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00112139,
+      -0.0045618,
+      0.05246195
+     ],
+     "tilt_deg": 1.19802298,
+     "peak_Nm": 17.32966392,
+     "rms_max_Nm": 2.87299992,
+     "load_Nm2": 56.32028802,
+     "xy_after_stop_m": 0.00372917,
+     "yaw_after_stop_rad": 0.01663695,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "case": [
+    1.0,
+    1.0,
+    0.0,
+    3,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05006537,
+      -1.984e-05,
+      -0.00013272
+     ],
+     "tilt_deg": 0.21646653,
+     "peak_Nm": 9.15857942,
+     "rms_max_Nm": 4.87774686,
+     "load_Nm2": 83.9060159,
+     "xy_after_stop_m": 0.01032496,
+     "yaw_after_stop_rad": 0.00053221,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      7.751e-05,
+      0.04930913,
+      -0.00034917
+     ],
+     "tilt_deg": 1.83889688,
+     "peak_Nm": 21.46734885,
+     "rms_max_Nm": 5.08655005,
+     "load_Nm2": 133.04486772,
+     "xy_after_stop_m": 0.00506505,
+     "yaw_after_stop_rad": 0.02189961,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00191654,
+      -0.00667981,
+      0.05418398
+     ],
+     "tilt_deg": 1.07497655,
+     "peak_Nm": 17.25723599,
+     "rms_max_Nm": 3.02825774,
+     "load_Nm2": 60.7777188,
+     "xy_after_stop_m": 0.00461617,
+     "yaw_after_stop_rad": 0.01926519,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "case": [
+    0.0,
+    1.0,
+    -0.01,
+    0,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008561,
+      -1.555e-05,
+      -0.00010395
+     ],
+     "tilt_deg": 0.23044764,
+     "peak_Nm": 8.59583986,
+     "rms_max_Nm": 4.4731262,
+     "load_Nm2": 73.83505523,
+     "xy_after_stop_m": 0.00996888,
+     "yaw_after_stop_rad": 0.00038343,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00079161,
+      0.05112717,
+      -0.00015637
+     ],
+     "tilt_deg": 1.64012709,
+     "peak_Nm": 23.5235871,
+     "rms_max_Nm": 4.3078338,
+     "load_Nm2": 126.23952067,
+     "xy_after_stop_m": 0.01125483,
+     "yaw_after_stop_rad": 0.0177417,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00036605,
+      0.00808753,
+      0.0503463
+     ],
+     "tilt_deg": 1.0102035,
+     "peak_Nm": 17.03877132,
+     "rms_max_Nm": 2.94670039,
+     "load_Nm2": 60.63417908,
+     "xy_after_stop_m": 0.00149233,
+     "yaw_after_stop_rad": 0.02435462,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "case": [
+    0.0,
+    1.0,
+    0.01,
+    0,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008462,
+      -2.827e-05,
+      -0.0001605
+     ],
+     "tilt_deg": 0.23326907,
+     "peak_Nm": 8.79807644,
+     "rms_max_Nm": 4.72878981,
+     "load_Nm2": 75.76547679,
+     "xy_after_stop_m": 0.00996551,
+     "yaw_after_stop_rad": 0.00055158,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00127511,
+      0.04860368,
+      0.00096394
+     ],
+     "tilt_deg": 1.74440731,
+     "peak_Nm": 21.95055984,
+     "rms_max_Nm": 5.19632406,
+     "load_Nm2": 127.9241294,
+     "xy_after_stop_m": 0.00782257,
+     "yaw_after_stop_rad": 0.02336148,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00225341,
+      -0.00946052,
+      0.05316305
+     ],
+     "tilt_deg": 1.12119154,
+     "peak_Nm": 16.82242725,
+     "rms_max_Nm": 2.93087104,
+     "load_Nm2": 57.94195217,
+     "xy_after_stop_m": 0.0062406,
+     "yaw_after_stop_rad": 0.01360621,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "case": [
+    1.0,
+    0.85,
+    -0.005,
+    3,
+    0.96,
+    1.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05010548,
+      -1.471e-05,
+      -0.00011268
+     ],
+     "tilt_deg": 0.21139951,
+     "peak_Nm": 8.96897776,
+     "rms_max_Nm": 4.73946216,
+     "load_Nm2": 82.2066004,
+     "xy_after_stop_m": 0.01044691,
+     "yaw_after_stop_rad": 0.00045979,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00069821,
+      0.05029829,
+      0.00226278
+     ],
+     "tilt_deg": 1.77831497,
+     "peak_Nm": 21.25996535,
+     "rms_max_Nm": 4.49821899,
+     "load_Nm2": 127.90118298,
+     "xy_after_stop_m": 0.01012092,
+     "yaw_after_stop_rad": 0.02203774,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00057063,
+      -0.00234529,
+      0.05394767
+     ],
+     "tilt_deg": 1.02032603,
+     "peak_Nm": 16.15275278,
+     "rms_max_Nm": 2.9844517,
+     "load_Nm2": 60.12253693,
+     "xy_after_stop_m": 0.00249932,
+     "yaw_after_stop_rad": 0.02750589,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "case": [
+    0.75,
+    1.16,
+    0.005,
+    4,
+    1.04,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.0500321,
+      -1.885e-05,
+      -0.00013124
+     ],
+     "tilt_deg": 0.2190978,
+     "peak_Nm": 9.63326343,
+     "rms_max_Nm": 4.94828138,
+     "load_Nm2": 83.13446848,
+     "xy_after_stop_m": 0.01021516,
+     "yaw_after_stop_rad": 0.0005748,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -5.426e-05,
+      0.04924496,
+      -0.00097139
+     ],
+     "tilt_deg": 1.91719343,
+     "peak_Nm": 21.26147906,
+     "rms_max_Nm": 5.29940615,
+     "load_Nm2": 127.81368674,
+     "xy_after_stop_m": 0.0045113,
+     "yaw_after_stop_rad": 0.02362528,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00186742,
+      -0.00859695,
+      0.05502621
+     ],
+     "tilt_deg": 1.11452327,
+     "peak_Nm": 17.89552868,
+     "rms_max_Nm": 3.04083031,
+     "load_Nm2": 61.87914389,
+     "xy_after_stop_m": 0.00588626,
+     "yaw_after_stop_rad": 0.01572468,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    0,
+    0.91,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05007787,
+      -2.023e-05,
+      -0.00013424
+     ],
+     "tilt_deg": 0.21696794,
+     "peak_Nm": 7.99548223,
+     "rms_max_Nm": 4.39569647,
+     "load_Nm2": 69.81149436,
+     "xy_after_stop_m": 0.01022831,
+     "yaw_after_stop_rad": 0.00051508,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00012082,
+      0.04956803,
+      -0.00343855
+     ],
+     "tilt_deg": 1.82992033,
+     "peak_Nm": 20.55082202,
+     "rms_max_Nm": 4.27197959,
+     "load_Nm2": 115.46385719,
+     "xy_after_stop_m": 0.00625453,
+     "yaw_after_stop_rad": 0.02424576,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00108419,
+      -0.00484227,
+      0.05365334
+     ],
+     "tilt_deg": 1.08447348,
+     "peak_Nm": 15.65020266,
+     "rms_max_Nm": 2.81915053,
+     "load_Nm2": 53.15314046,
+     "xy_after_stop_m": 0.00358871,
+     "yaw_after_stop_rad": 0.02549535,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    0,
+    1.09,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008239,
+      -2.56e-05,
+      -0.00011743
+     ],
+     "tilt_deg": 0.21964615,
+     "peak_Nm": 9.44906714,
+     "rms_max_Nm": 4.79180549,
+     "load_Nm2": 79.15104409,
+     "xy_after_stop_m": 0.00972241,
+     "yaw_after_stop_rad": 0.00044152,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00023328,
+      0.04971125,
+      -0.00178057
+     ],
+     "tilt_deg": 1.59387072,
+     "peak_Nm": 25.70046775,
+     "rms_max_Nm": 4.66884161,
+     "load_Nm2": 137.49130632,
+     "xy_after_stop_m": 0.0086736,
+     "yaw_after_stop_rad": 0.01835816,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00336747,
+      0.00309328,
+      0.04912633
+     ],
+     "tilt_deg": 1.10959022,
+     "peak_Nm": 18.06312252,
+     "rms_max_Nm": 3.06815849,
+     "load_Nm2": 67.29074079,
+     "xy_after_stop_m": 0.00179508,
+     "yaw_after_stop_rad": 0.01916933,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    6,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008595,
+      -2.166e-05,
+      -0.00013361
+     ],
+     "tilt_deg": 0.21341286,
+     "peak_Nm": 8.72366718,
+     "rms_max_Nm": 4.59935187,
+     "load_Nm2": 74.65995062,
+     "xy_after_stop_m": 0.0102617,
+     "yaw_after_stop_rad": 0.00046966,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00048149,
+      0.05163924,
+      0.00438742
+     ],
+     "tilt_deg": 1.77777631,
+     "peak_Nm": 19.75709941,
+     "rms_max_Nm": 5.01646082,
+     "load_Nm2": 117.10559008,
+     "xy_after_stop_m": 0.00631584,
+     "yaw_after_stop_rad": 0.02331052,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00099346,
+      -0.00233481,
+      0.05510288
+     ],
+     "tilt_deg": 1.06320127,
+     "peak_Nm": 16.92779041,
+     "rms_max_Nm": 2.96079029,
+     "load_Nm2": 58.91135624,
+     "xy_after_stop_m": 0.00456262,
+     "yaw_after_stop_rad": 0.01775899,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    2,
+    1.0,
+    1.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008577,
+      -2.162e-05,
+      -0.00013368
+     ],
+     "tilt_deg": 0.21403135,
+     "peak_Nm": 8.72366718,
+     "rms_max_Nm": 4.59988214,
+     "load_Nm2": 74.69104265,
+     "xy_after_stop_m": 0.01006656,
+     "yaw_after_stop_rad": 0.00046844,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00032316,
+      0.04975914,
+      0.00135087
+     ],
+     "tilt_deg": 1.70225668,
+     "peak_Nm": 22.57035334,
+     "rms_max_Nm": 4.56557728,
+     "load_Nm2": 127.97789553,
+     "xy_after_stop_m": 0.01605698,
+     "yaw_after_stop_rad": 0.03705543,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00109286,
+      -0.00079697,
+      0.05179872
+     ],
+     "tilt_deg": 0.99276766,
+     "peak_Nm": 16.48823491,
+     "rms_max_Nm": 2.93285517,
+     "load_Nm2": 58.8407644,
+     "xy_after_stop_m": 0.00184758,
+     "yaw_after_stop_rad": 0.02305785,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    10,
+    1.0,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008642,
+      -2.168e-05,
+      -0.00013406
+     ],
+     "tilt_deg": 0.2136667,
+     "peak_Nm": 8.72366718,
+     "rms_max_Nm": 4.59857175,
+     "load_Nm2": 74.62581058,
+     "xy_after_stop_m": 0.01045394,
+     "yaw_after_stop_rad": 0.00047001,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00141095,
+      0.05123995,
+      0.00527891
+     ],
+     "tilt_deg": 1.78290179,
+     "peak_Nm": 19.79318039,
+     "rms_max_Nm": 5.03880038,
+     "load_Nm2": 98.4517127,
+     "xy_after_stop_m": 0.00576055,
+     "yaw_after_stop_rad": 0.02574082,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00248582,
+      0.00049766,
+      0.05170563
+     ],
+     "tilt_deg": 1.08175855,
+     "peak_Nm": 16.92042287,
+     "rms_max_Nm": 3.03378683,
+     "load_Nm2": 62.26522029,
+     "xy_after_stop_m": 0.00510268,
+     "yaw_after_stop_rad": 0.01876493,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    3,
+    0.94,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008096,
+      -2.079e-05,
+      -0.00013404
+     ],
+     "tilt_deg": 0.21467575,
+     "peak_Nm": 8.72366718,
+     "rms_max_Nm": 4.46521095,
+     "load_Nm2": 71.44916232,
+     "xy_after_stop_m": 0.01028344,
+     "yaw_after_stop_rad": 0.00049889,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00165985,
+      0.04873707,
+      -1.351e-05
+     ],
+     "tilt_deg": 1.84123711,
+     "peak_Nm": 18.83977389,
+     "rms_max_Nm": 4.77145323,
+     "load_Nm2": 115.960751,
+     "xy_after_stop_m": 0.00828188,
+     "yaw_after_stop_rad": 0.02783202,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      8.405e-05,
+      -0.00370175,
+      0.05361559
+     ],
+     "tilt_deg": 1.07836786,
+     "peak_Nm": 16.09880915,
+     "rms_max_Nm": 2.88616622,
+     "load_Nm2": 53.69005618,
+     "xy_after_stop_m": 0.00370913,
+     "yaw_after_stop_rad": 0.0230444,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "case": [
+    0.0,
+    1.0,
+    0.0,
+    3,
+    1.06,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008612,
+      -2.339e-05,
+      -0.00012771
+     ],
+     "tilt_deg": 0.21655353,
+     "peak_Nm": 9.18589063,
+     "rms_max_Nm": 4.72849753,
+     "load_Nm2": 77.73057583,
+     "xy_after_stop_m": 0.00995444,
+     "yaw_after_stop_rad": 0.00044246,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00051276,
+      0.04933508,
+      0.00449289
+     ],
+     "tilt_deg": 1.67872838,
+     "peak_Nm": 21.86804277,
+     "rms_max_Nm": 4.7194753,
+     "load_Nm2": 136.13965495,
+     "xy_after_stop_m": 0.00653975,
+     "yaw_after_stop_rad": 0.01580742,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00155124,
+      0.00187604,
+      0.05332635
+     ],
+     "tilt_deg": 1.09405947,
+     "peak_Nm": 17.68427223,
+     "rms_max_Nm": 3.00415203,
+     "load_Nm2": 62.58355392,
+     "xy_after_stop_m": 0.00218463,
+     "yaw_after_stop_rad": 0.01851178,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "case": [
+    0.0,
+    1.0,
+    -0.01,
+    2,
+    0.97,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008389,
+      -1.526e-05,
+      -0.000105
+     ],
+     "tilt_deg": 0.22527227,
+     "peak_Nm": 8.62322922,
+     "rms_max_Nm": 4.40661146,
+     "load_Nm2": 72.20576525,
+     "xy_after_stop_m": 0.01015221,
+     "yaw_after_stop_rad": 0.00039624,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00106898,
+      0.05069456,
+      0.00093103
+     ],
+     "tilt_deg": 1.700571,
+     "peak_Nm": 21.28764148,
+     "rms_max_Nm": 4.18563174,
+     "load_Nm2": 115.80459425,
+     "xy_after_stop_m": 0.01000737,
+     "yaw_after_stop_rad": 0.01810073,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00259165,
+      0.01002199,
+      0.05122693
+     ],
+     "tilt_deg": 0.99550124,
+     "peak_Nm": 16.63846419,
+     "rms_max_Nm": 2.90429405,
+     "load_Nm2": 57.97444784,
+     "xy_after_stop_m": 0.0015959,
+     "yaw_after_stop_rad": 0.02459713,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "case": [
+    0.0,
+    1.0,
+    0.01,
+    2,
+    1.03,
+    0.0
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008424,
+      -3.07e-05,
+      -0.00015166
+     ],
+     "tilt_deg": 0.22836317,
+     "peak_Nm": 9.02917477,
+     "rms_max_Nm": 4.79422165,
+     "load_Nm2": 77.29053042,
+     "xy_after_stop_m": 0.00998269,
+     "yaw_after_stop_rad": 0.00053606,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00095978,
+      0.04840232,
+      -0.00748971
+     ],
+     "tilt_deg": 1.72439939,
+     "peak_Nm": 21.16525382,
+     "rms_max_Nm": 5.39561927,
+     "load_Nm2": 130.31129613,
+     "xy_after_stop_m": 0.0183855,
+     "yaw_after_stop_rad": 0.05486241,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00330482,
+      -0.00888862,
+      0.05403738
+     ],
+     "tilt_deg": 1.14355783,
+     "peak_Nm": 17.17978196,
+     "rms_max_Nm": 2.95651014,
+     "load_Nm2": 59.65942989,
+     "xy_after_stop_m": 0.00516179,
+     "yaw_after_stop_rad": 0.01466525,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "case": [
+    0.8132,
+    1.254,
+    0.00833,
+    1,
+    1.0765,
+    0.9601
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05001764,
+      -8.13e-06,
+      -9.624e-05
+     ],
+     "tilt_deg": 0.22422738,
+     "peak_Nm": 10.08531123,
+     "rms_max_Nm": 5.092967,
+     "load_Nm2": 85.69247469,
+     "xy_after_stop_m": 0.00998732,
+     "yaw_after_stop_rad": 0.00059791,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00230581,
+      0.04868302,
+      -0.0105222
+     ],
+     "tilt_deg": 1.8562187,
+     "peak_Nm": 23.65117593,
+     "rms_max_Nm": 5.64853809,
+     "load_Nm2": 138.16967042,
+     "xy_after_stop_m": 0.00556277,
+     "yaw_after_stop_rad": 0.01761483,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00250255,
+      -0.0124572,
+      0.0523371
+     ],
+     "tilt_deg": 1.16390952,
+     "peak_Nm": 18.08659466,
+     "rms_max_Nm": 3.04599887,
+     "load_Nm2": 63.68627618,
+     "xy_after_stop_m": 0.00778256,
+     "yaw_after_stop_rad": 0.01470913,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "case": [
+    0.5268,
+    0.8832,
+    -0.00963,
+    9,
+    1.0284,
+    0.911
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05011208,
+      -1.605e-05,
+      -9.542e-05
+     ],
+     "tilt_deg": 0.2245856,
+     "peak_Nm": 8.92602849,
+     "rms_max_Nm": 4.72720208,
+     "load_Nm2": 81.60029431,
+     "xy_after_stop_m": 0.01043756,
+     "yaw_after_stop_rad": 0.00037815,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00089786,
+      0.05272443,
+      0.00623772
+     ],
+     "tilt_deg": 1.69804337,
+     "peak_Nm": 20.47088542,
+     "rms_max_Nm": 5.09501536,
+     "load_Nm2": 118.28231819,
+     "xy_after_stop_m": 0.02051055,
+     "yaw_after_stop_rad": 0.05123318,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00098541,
+      0.00657156,
+      0.05098725
+     ],
+     "tilt_deg": 1.00579097,
+     "peak_Nm": 17.02383068,
+     "rms_max_Nm": 3.16882793,
+     "load_Nm2": 70.63490763,
+     "xy_after_stop_m": 0.0020559,
+     "yaw_after_stop_rad": 0.02328375,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "case": [
+    0.7315,
+    0.9635,
+    -0.00236,
+    1,
+    1.0469,
+    0.9225
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05008501,
+      -1.975e-05,
+      -0.00012547
+     ],
+     "tilt_deg": 0.21196878,
+     "peak_Nm": 9.38031716,
+     "rms_max_Nm": 4.8832829,
+     "load_Nm2": 84.28390634,
+     "xy_after_stop_m": 0.01004434,
+     "yaw_after_stop_rad": 0.00046147,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -5.733e-05,
+      0.05042292,
+      0.00060126
+     ],
+     "tilt_deg": 1.68244737,
+     "peak_Nm": 25.61684022,
+     "rms_max_Nm": 4.56430546,
+     "load_Nm2": 134.8707314,
+     "xy_after_stop_m": 0.01244973,
+     "yaw_after_stop_rad": 0.02650937,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00235881,
+      -0.00064224,
+      0.04997957
+     ],
+     "tilt_deg": 0.99635239,
+     "peak_Nm": 17.40467121,
+     "rms_max_Nm": 3.0963794,
+     "load_Nm2": 66.69973534,
+     "xy_after_stop_m": 0.00149115,
+     "yaw_after_stop_rad": 0.02456058,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "case": [
+    0.7763,
+    1.1797,
+    -0.00954,
+    7,
+    0.9871,
+    0.2694
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05002814,
+      -4.95e-06,
+      -7.222e-05
+     ],
+     "tilt_deg": 0.21124413,
+     "peak_Nm": 9.17198039,
+     "rms_max_Nm": 4.65339425,
+     "load_Nm2": 78.92452855,
+     "xy_after_stop_m": 0.01052652,
+     "yaw_after_stop_rad": 0.00046625,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00065299,
+      0.05114431,
+      0.00033787
+     ],
+     "tilt_deg": 1.95747704,
+     "peak_Nm": 20.40005011,
+     "rms_max_Nm": 4.79424607,
+     "load_Nm2": 111.13151438,
+     "xy_after_stop_m": 0.00633875,
+     "yaw_after_stop_rad": 0.02557069,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00197777,
+      0.00092261,
+      0.05299267
+     ],
+     "tilt_deg": 1.22972624,
+     "peak_Nm": 17.25125188,
+     "rms_max_Nm": 3.01600369,
+     "load_Nm2": 59.94770456,
+     "xy_after_stop_m": 0.00283863,
+     "yaw_after_stop_rad": 0.0253327,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "case": [
+    0.4305,
+    1.0026,
+    0.00492,
+    8,
+    0.9542,
+    0.556
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05007208,
+      -2.322e-05,
+      -0.00014821
+     ],
+     "tilt_deg": 0.23247151,
+     "peak_Nm": 8.95860526,
+     "rms_max_Nm": 4.67773825,
+     "load_Nm2": 76.49424073,
+     "xy_after_stop_m": 0.0105944,
+     "yaw_after_stop_rad": 0.00056609,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00064061,
+      0.04846468,
+      0.00417645
+     ],
+     "tilt_deg": 1.93288919,
+     "peak_Nm": 19.41793407,
+     "rms_max_Nm": 4.95192054,
+     "load_Nm2": 104.38928555,
+     "xy_after_stop_m": 0.00479884,
+     "yaw_after_stop_rad": 0.0230901,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00179666,
+      -0.00541274,
+      0.0548353
+     ],
+     "tilt_deg": 1.14167042,
+     "peak_Nm": 16.11906594,
+     "rms_max_Nm": 3.00974219,
+     "load_Nm2": 59.65086044,
+     "xy_after_stop_m": 0.00863777,
+     "yaw_after_stop_rad": 0.02157299,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "case": [
+    0.1652,
+    0.8291,
+    0.00603,
+    7,
+    1.0884,
+    0.3187
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05010419,
+      -1.871e-05,
+      -2.389e-05
+     ],
+     "tilt_deg": 0.21797988,
+     "peak_Nm": 9.45542134,
+     "rms_max_Nm": 5.02735111,
+     "load_Nm2": 83.04273392,
+     "xy_after_stop_m": 0.01013977,
+     "yaw_after_stop_rad": 0.000618,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00139881,
+      0.05063151,
+      0.0021253
+     ],
+     "tilt_deg": 1.84819069,
+     "peak_Nm": 22.63295697,
+     "rms_max_Nm": 5.4775244,
+     "load_Nm2": 134.35259943,
+     "xy_after_stop_m": 0.01225645,
+     "yaw_after_stop_rad": 0.03609302,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00408253,
+      -0.00550395,
+      0.05555917
+     ],
+     "tilt_deg": 1.17764761,
+     "peak_Nm": 17.49347181,
+     "rms_max_Nm": 3.17924385,
+     "load_Nm2": 67.66175142,
+     "xy_after_stop_m": 0.00595061,
+     "yaw_after_stop_rad": 0.01359901,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "case": [
+    0.87,
+    0.8474,
+    0.00557,
+    5,
+    0.9902,
+    0.6022
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05011012,
+      -2.345e-05,
+      -0.00012876
+     ],
+     "tilt_deg": 0.24131354,
+     "peak_Nm": 9.0405893,
+     "rms_max_Nm": 4.9410374,
+     "load_Nm2": 84.49845541,
+     "xy_after_stop_m": 0.0104223,
+     "yaw_after_stop_rad": 0.00053142,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00177744,
+      0.04868804,
+      -0.00016686
+     ],
+     "tilt_deg": 1.89305655,
+     "peak_Nm": 21.0661748,
+     "rms_max_Nm": 5.03770058,
+     "load_Nm2": 119.97616927,
+     "xy_after_stop_m": 0.00813775,
+     "yaw_after_stop_rad": 0.03273071,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00209091,
+      -0.01036317,
+      0.05506112
+     ],
+     "tilt_deg": 1.05772792,
+     "peak_Nm": 16.46716831,
+     "rms_max_Nm": 3.04053417,
+     "load_Nm2": 62.5285911,
+     "xy_after_stop_m": 0.00750161,
+     "yaw_after_stop_rad": 0.01838636,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "case": [
+    0.3151,
+    1.1329,
+    -0.00365,
+    7,
+    1.013,
+    0.4881
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.0500436,
+      -1.731e-05,
+      -0.00011834
+     ],
+     "tilt_deg": 0.21018184,
+     "peak_Nm": 9.00019628,
+     "rms_max_Nm": 4.6434178,
+     "load_Nm2": 76.71206373,
+     "xy_after_stop_m": 0.01034313,
+     "yaw_after_stop_rad": 0.00047679,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.0008106,
+      0.05117887,
+      0.0025581
+     ],
+     "tilt_deg": 1.87342965,
+     "peak_Nm": 20.52089009,
+     "rms_max_Nm": 5.021007,
+     "load_Nm2": 113.78433098,
+     "xy_after_stop_m": 0.00675417,
+     "yaw_after_stop_rad": 0.0274499,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -4.579e-05,
+      -0.00056266,
+      0.05329786
+     ],
+     "tilt_deg": 1.11301622,
+     "peak_Nm": 17.23163508,
+     "rms_max_Nm": 3.01714204,
+     "load_Nm2": 60.79133481,
+     "xy_after_stop_m": 0.00358252,
+     "yaw_after_stop_rad": 0.02285934,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "case": [
+    0.889,
+    0.85,
+    0.00049,
+    5,
+    0.9991,
+    0.8779
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05011156,
+      -1.951e-05,
+      -0.00012273
+     ],
+     "tilt_deg": 0.22091961,
+     "peak_Nm": 9.01059614,
+     "rms_max_Nm": 4.89613427,
+     "load_Nm2": 84.56945581,
+     "xy_after_stop_m": 0.0103997,
+     "yaw_after_stop_rad": 0.00048482,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00158762,
+      0.047609,
+      -0.00281338
+     ],
+     "tilt_deg": 1.76569513,
+     "peak_Nm": 22.71684983,
+     "rms_max_Nm": 5.02760936,
+     "load_Nm2": 129.07628681,
+     "xy_after_stop_m": 0.02565066,
+     "yaw_after_stop_rad": 0.07489035,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00233689,
+      -0.00631816,
+      0.05388603
+     ],
+     "tilt_deg": 1.01924134,
+     "peak_Nm": 16.59668352,
+     "rms_max_Nm": 3.04705506,
+     "load_Nm2": 62.63205434,
+     "xy_after_stop_m": 0.00483037,
+     "yaw_after_stop_rad": 0.02417469,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "case": [
+    0.8537,
+    0.7665,
+    0.00294,
+    2,
+    0.9388,
+    0.6619
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05012205,
+      -2.084e-05,
+      -9.249e-05
+     ],
+     "tilt_deg": 0.24072632,
+     "peak_Nm": 8.94460008,
+     "rms_max_Nm": 4.78753021,
+     "load_Nm2": 81.37452725,
+     "xy_after_stop_m": 0.01042638,
+     "yaw_after_stop_rad": 0.00049833,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.0017494,
+      0.04725062,
+      0.00099846
+     ],
+     "tilt_deg": 1.78060593,
+     "peak_Nm": 21.58404853,
+     "rms_max_Nm": 4.74511336,
+     "load_Nm2": 122.13228132,
+     "xy_after_stop_m": 0.01021449,
+     "yaw_after_stop_rad": 0.02713168,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00215038,
+      -0.00904511,
+      0.05349948
+     ],
+     "tilt_deg": 1.02680711,
+     "peak_Nm": 15.61883135,
+     "rms_max_Nm": 2.99384371,
+     "load_Nm2": 58.32422578,
+     "xy_after_stop_m": 0.00615678,
+     "yaw_after_stop_rad": 0.01945802,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "case": [
+    0.5714,
+    0.8685,
+    0.00839,
+    5,
+    0.9546,
+    0.57
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05010707,
+      -2.594e-05,
+      -0.00013563
+     ],
+     "tilt_deg": 0.25747797,
+     "peak_Nm": 8.96153633,
+     "rms_max_Nm": 4.80399914,
+     "load_Nm2": 79.63714747,
+     "xy_after_stop_m": 0.01046648,
+     "yaw_after_stop_rad": 0.00056351,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00194419,
+      0.04672609,
+      0.00108413
+     ],
+     "tilt_deg": 1.8337753,
+     "peak_Nm": 19.23093943,
+     "rms_max_Nm": 4.91507957,
+     "load_Nm2": 107.70726246,
+     "xy_after_stop_m": 0.0048531,
+     "yaw_after_stop_rad": 0.02897095,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00027409,
+      -0.01161486,
+      0.05401476
+     ],
+     "tilt_deg": 1.07611094,
+     "peak_Nm": 15.93072932,
+     "rms_max_Nm": 2.98868754,
+     "load_Nm2": 59.56296917,
+     "xy_after_stop_m": 0.00872761,
+     "yaw_after_stop_rad": 0.02170552,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "case": [
+    0.4367,
+    1.0926,
+    0.00209,
+    0,
+    1.0539,
+    0.6419
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05005511,
+      -2.17e-05,
+      -0.00013548
+     ],
+     "tilt_deg": 0.21197004,
+     "peak_Nm": 9.45133493,
+     "rms_max_Nm": 4.84204236,
+     "load_Nm2": 80.924421,
+     "xy_after_stop_m": 0.00991678,
+     "yaw_after_stop_rad": 0.0005074,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.001169,
+      0.0512206,
+      -0.00260554
+     ],
+     "tilt_deg": 1.73017474,
+     "peak_Nm": 25.64389521,
+     "rms_max_Nm": 4.55643279,
+     "load_Nm2": 138.15974202,
+     "xy_after_stop_m": 0.00715604,
+     "yaw_after_stop_rad": 0.0200388,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00372553,
+      -0.00539462,
+      0.05151694
+     ],
+     "tilt_deg": 1.03105703,
+     "peak_Nm": 17.66772535,
+     "rms_max_Nm": 3.0472483,
+     "load_Nm2": 64.19504469,
+     "xy_after_stop_m": 0.00218807,
+     "yaw_after_stop_rad": 0.02420754,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "case": [
+    0.3227,
+    1.2906,
+    -0.00389,
+    7,
+    0.9894,
+    0.7482
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05000826,
+      -2.6e-06,
+      -6.357e-05
+     ],
+     "tilt_deg": 0.20295074,
+     "peak_Nm": 9.10928167,
+     "rms_max_Nm": 4.60327219,
+     "load_Nm2": 74.84832863,
+     "xy_after_stop_m": 0.01041262,
+     "yaw_after_stop_rad": 0.00050227,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00105201,
+      0.05024951,
+      -0.00062592
+     ],
+     "tilt_deg": 1.98447072,
+     "peak_Nm": 20.45766674,
+     "rms_max_Nm": 4.94668295,
+     "load_Nm2": 104.88437206,
+     "xy_after_stop_m": 0.00588924,
+     "yaw_after_stop_rad": 0.02662367,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00081209,
+      -0.00212833,
+      0.05262127
+     ],
+     "tilt_deg": 1.26986923,
+     "peak_Nm": 16.98639779,
+     "rms_max_Nm": 2.98267617,
+     "load_Nm2": 57.41597303,
+     "xy_after_stop_m": 0.003629,
+     "yaw_after_stop_rad": 0.02619206,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "case": [
+    0.0875,
+    0.9244,
+    0.00272,
+    3,
+    0.9324,
+    0.1121
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05010208,
+      -2.225e-05,
+      -0.00013592
+     ],
+     "tilt_deg": 0.22523245,
+     "peak_Nm": 8.73739241,
+     "rms_max_Nm": 4.52982232,
+     "load_Nm2": 72.8106907,
+     "xy_after_stop_m": 0.01032222,
+     "yaw_after_stop_rad": 0.00051179,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.0021985,
+      0.04751722,
+      -0.00163281
+     ],
+     "tilt_deg": 1.83090212,
+     "peak_Nm": 18.59047064,
+     "rms_max_Nm": 4.80028132,
+     "load_Nm2": 110.27514157,
+     "xy_after_stop_m": 0.00762479,
+     "yaw_after_stop_rad": 0.03405017,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00156582,
+      -0.00574289,
+      0.05467966
+     ],
+     "tilt_deg": 1.05979473,
+     "peak_Nm": 15.81996307,
+     "rms_max_Nm": 2.90466588,
+     "load_Nm2": 54.1925638,
+     "xy_after_stop_m": 0.00485533,
+     "yaw_after_stop_rad": 0.02221765,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "case": [
+    0.0965,
+    0.9208,
+    -0.00989,
+    10,
+    1.0086,
+    0.1242
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05010766,
+      -1.752e-05,
+      -9.27e-05
+     ],
+     "tilt_deg": 0.22948206,
+     "peak_Nm": 8.63588866,
+     "rms_max_Nm": 4.55460171,
+     "load_Nm2": 76.05732936,
+     "xy_after_stop_m": 0.01044956,
+     "yaw_after_stop_rad": 0.00037139,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00090258,
+      0.05809639,
+      0.00850148
+     ],
+     "tilt_deg": 1.71129301,
+     "peak_Nm": 19.82481343,
+     "rms_max_Nm": 4.83460284,
+     "load_Nm2": 106.67146666,
+     "xy_after_stop_m": 0.00583768,
+     "yaw_after_stop_rad": 0.02039712,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00200774,
+      0.00738742,
+      0.05011757
+     ],
+     "tilt_deg": 1.00195919,
+     "peak_Nm": 16.98170769,
+     "rms_max_Nm": 3.17497088,
+     "load_Nm2": 68.39737711,
+     "xy_after_stop_m": 0.00240578,
+     "yaw_after_stop_rad": 0.02294672,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "case": [
+    0.4295,
+    0.9609,
+    -0.00557,
+    4,
+    1.0667,
+    0.9295
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05009289,
+      -1.832e-05,
+      -0.00011598
+     ],
+     "tilt_deg": 0.22212924,
+     "peak_Nm": 9.33366015,
+     "rms_max_Nm": 4.80309676,
+     "load_Nm2": 82.18599115,
+     "xy_after_stop_m": 0.01007846,
+     "yaw_after_stop_rad": 0.00041013,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00066536,
+      0.04803014,
+      0.00381819
+     ],
+     "tilt_deg": 1.70286465,
+     "peak_Nm": 22.59895038,
+     "rms_max_Nm": 4.93223158,
+     "load_Nm2": 137.76435235,
+     "xy_after_stop_m": 0.02001397,
+     "yaw_after_stop_rad": 0.04748377,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00076667,
+      0.00619838,
+      0.0520159
+     ],
+     "tilt_deg": 1.00824768,
+     "peak_Nm": 17.56355159,
+     "rms_max_Nm": 3.08187978,
+     "load_Nm2": 66.45662284,
+     "xy_after_stop_m": 0.00155961,
+     "yaw_after_stop_rad": 0.02229918,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "case": [
+    0.4755,
+    0.7582,
+    -0.00287,
+    3,
+    0.9951,
+    0.457
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05013613,
+      -2.545e-05,
+      -4.788e-05
+     ],
+     "tilt_deg": 0.20971418,
+     "peak_Nm": 8.7441532,
+     "rms_max_Nm": 4.80287097,
+     "load_Nm2": 81.52202869,
+     "xy_after_stop_m": 0.01022258,
+     "yaw_after_stop_rad": 0.00040189,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00336049,
+      0.04817117,
+      0.0045665
+     ],
+     "tilt_deg": 1.66061515,
+     "peak_Nm": 21.82257301,
+     "rms_max_Nm": 4.41008358,
+     "load_Nm2": 122.49793701,
+     "xy_after_stop_m": 0.01651104,
+     "yaw_after_stop_rad": 0.0368313,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00130304,
+      9.813e-05,
+      0.05270624
+     ],
+     "tilt_deg": 1.02793195,
+     "peak_Nm": 16.35009045,
+     "rms_max_Nm": 2.96179004,
+     "load_Nm2": 60.53670696,
+     "xy_after_stop_m": 0.00224461,
+     "yaw_after_stop_rad": 0.0210803,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "case": [
+    0.9981,
+    0.8827,
+    -0.00268,
+    10,
+    0.9989,
+    0.2938
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05010006,
+      -1.75e-05,
+      -0.00012165
+     ],
+     "tilt_deg": 0.21293011,
+     "peak_Nm": 9.01209393,
+     "rms_max_Nm": 4.86104992,
+     "load_Nm2": 84.65557482,
+     "xy_after_stop_m": 0.01068345,
+     "yaw_after_stop_rad": 0.00047349,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00031394,
+      0.05044908,
+      0.00430911
+     ],
+     "tilt_deg": 1.80476449,
+     "peak_Nm": 20.02586496,
+     "rms_max_Nm": 5.10325866,
+     "load_Nm2": 105.39076344,
+     "xy_after_stop_m": 0.00558159,
+     "yaw_after_stop_rad": 0.02645649,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00246088,
+      -0.00063429,
+      0.05304447
+     ],
+     "tilt_deg": 1.08175427,
+     "peak_Nm": 16.95949365,
+     "rms_max_Nm": 3.11524414,
+     "load_Nm2": 65.95469053,
+     "xy_after_stop_m": 0.00575732,
+     "yaw_after_stop_rad": 0.02349706,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "case": [
+    0.5377,
+    1.0932,
+    0.00188,
+    5,
+    1.0776,
+    0.4549
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05005568,
+      -2.159e-05,
+      -0.00013519
+     ],
+     "tilt_deg": 0.21211534,
+     "peak_Nm": 9.69197414,
+     "rms_max_Nm": 4.91528895,
+     "load_Nm2": 83.07105922,
+     "xy_after_stop_m": 0.01012484,
+     "yaw_after_stop_rad": 0.00050181,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00137614,
+      0.05031638,
+      -0.00041909
+     ],
+     "tilt_deg": 1.78431227,
+     "peak_Nm": 21.58590407,
+     "rms_max_Nm": 5.36678958,
+     "load_Nm2": 140.82443711,
+     "xy_after_stop_m": 0.01373355,
+     "yaw_after_stop_rad": 0.04497634,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00218173,
+      -0.00566978,
+      0.05312297
+     ],
+     "tilt_deg": 1.0818413,
+     "peak_Nm": 18.06541901,
+     "rms_max_Nm": 3.06250839,
+     "load_Nm2": 63.86956486,
+     "xy_after_stop_m": 0.00370771,
+     "yaw_after_stop_rad": 0.02071638,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "case": [
+    0.2113,
+    1.1414,
+    0.00702,
+    3,
+    0.9138,
+    0.7115
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05003148,
+      -2.17e-05,
+      -0.00014351
+     ],
+     "tilt_deg": 0.24484003,
+     "peak_Nm": 9.01349715,
+     "rms_max_Nm": 4.54366323,
+     "load_Nm2": 71.73686362,
+     "xy_after_stop_m": 0.01042204,
+     "yaw_after_stop_rad": 0.00062973,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00121522,
+      0.04560529,
+      -0.00608482
+     ],
+     "tilt_deg": 1.99002556,
+     "peak_Nm": 18.77791897,
+     "rms_max_Nm": 4.72098857,
+     "load_Nm2": 100.72290409,
+     "xy_after_stop_m": 0.00819293,
+     "yaw_after_stop_rad": 0.03491502,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00083665,
+      -0.00963536,
+      0.05563872
+     ],
+     "tilt_deg": 1.2910847,
+     "peak_Nm": 15.5485536,
+     "rms_max_Nm": 2.8889742,
+     "load_Nm2": 52.88041295,
+     "xy_after_stop_m": 0.00778901,
+     "yaw_after_stop_rad": 0.02231578,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "case": [
+    0.1182,
+    1.1689,
+    -0.00644,
+    1,
+    1.0754,
+    0.8051
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05004245,
+      -1.583e-05,
+      -0.00010902
+     ],
+     "tilt_deg": 0.22872797,
+     "peak_Nm": 9.46336772,
+     "rms_max_Nm": 4.6619545,
+     "load_Nm2": 77.35743121,
+     "xy_after_stop_m": 0.00984318,
+     "yaw_after_stop_rad": 0.00041905,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00222762,
+      0.05171854,
+      -0.00131178
+     ],
+     "tilt_deg": 1.64174255,
+     "peak_Nm": 25.14167691,
+     "rms_max_Nm": 4.55173559,
+     "load_Nm2": 139.73973553,
+     "xy_after_stop_m": 0.01117026,
+     "yaw_after_stop_rad": 0.02047635,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00084982,
+      0.00532335,
+      0.04971986
+     ],
+     "tilt_deg": 1.01373893,
+     "peak_Nm": 17.97277164,
+     "rms_max_Nm": 3.05330618,
+     "load_Nm2": 64.69437078,
+     "xy_after_stop_m": 0.00145669,
+     "yaw_after_stop_rad": 0.02466447,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "case": [
+    0.741,
+    1.0302,
+    0.00538,
+    9,
+    0.9758,
+    0.5457
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05006,
+      -2.3e-05,
+      -0.00014856
+     ],
+     "tilt_deg": 0.23602796,
+     "peak_Nm": 9.13163962,
+     "rms_max_Nm": 4.81887073,
+     "load_Nm2": 80.41376136,
+     "xy_after_stop_m": 0.01064964,
+     "yaw_after_stop_rad": 0.00058713,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00094488,
+      0.04682219,
+      0.0021215
+     ],
+     "tilt_deg": 1.97855673,
+     "peak_Nm": 19.96058871,
+     "rms_max_Nm": 5.14651336,
+     "load_Nm2": 112.18242106,
+     "xy_after_stop_m": 0.00444777,
+     "yaw_after_stop_rad": 0.02634946,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00253949,
+      -0.00792987,
+      0.05190324
+     ],
+     "tilt_deg": 1.15639743,
+     "peak_Nm": 16.53671275,
+     "rms_max_Nm": 3.1011566,
+     "load_Nm2": 64.09567554,
+     "xy_after_stop_m": 0.0107872,
+     "yaw_after_stop_rad": 0.01934996,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "case": [
+    0.1148,
+    0.9657,
+    0.00178,
+    9,
+    0.9711,
+    0.1257
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05009314,
+      -2.189e-05,
+      -0.00013989
+     ],
+     "tilt_deg": 0.21769685,
+     "peak_Nm": 8.7628428,
+     "rms_max_Nm": 4.60035174,
+     "load_Nm2": 74.65413267,
+     "xy_after_stop_m": 0.01051747,
+     "yaw_after_stop_rad": 0.00049746,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00061055,
+      0.05165892,
+      0.01102986
+     ],
+     "tilt_deg": 1.81952136,
+     "peak_Nm": 19.31188532,
+     "rms_max_Nm": 4.86674553,
+     "load_Nm2": 102.67407503,
+     "xy_after_stop_m": 0.01141068,
+     "yaw_after_stop_rad": 0.04833088,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00212398,
+      -0.00073127,
+      0.05346067
+     ],
+     "tilt_deg": 1.11007297,
+     "peak_Nm": 16.41290575,
+     "rms_max_Nm": 3.01108219,
+     "load_Nm2": 60.35624686,
+     "xy_after_stop_m": 0.00580982,
+     "yaw_after_stop_rad": 0.02079466,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "case": [
+    0.629,
+    0.8074,
+    -0.00513,
+    9,
+    1.0601,
+    0.8154
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05012219,
+      -2.665e-05,
+      -5.349e-05
+     ],
+     "tilt_deg": 0.21540682,
+     "peak_Nm": 9.31342275,
+     "rms_max_Nm": 4.94438485,
+     "load_Nm2": 85.95837843,
+     "xy_after_stop_m": 0.01037458,
+     "yaw_after_stop_rad": 0.00038812,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00067166,
+      0.05192758,
+      0.00554054
+     ],
+     "tilt_deg": 1.60396777,
+     "peak_Nm": 21.5553682,
+     "rms_max_Nm": 5.31989158,
+     "load_Nm2": 126.68100667,
+     "xy_after_stop_m": 0.01083215,
+     "yaw_after_stop_rad": 0.03041874,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      2.454e-05,
+      0.00251268,
+      0.05082843
+     ],
+     "tilt_deg": 1.05099128,
+     "peak_Nm": 17.24577033,
+     "rms_max_Nm": 3.18843724,
+     "load_Nm2": 72.01211182,
+     "xy_after_stop_m": 0.00249681,
+     "yaw_after_stop_rad": 0.02428805,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "case": [
+    0.756,
+    1.126,
+    -0.0048,
+    10,
+    1.0646,
+    0.8363
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05004489,
+      -1.6e-05,
+      -0.00011519
+     ],
+     "tilt_deg": 0.21573968,
+     "peak_Nm": 9.65545577,
+     "rms_max_Nm": 4.86361398,
+     "load_Nm2": 83.57187207,
+     "xy_after_stop_m": 0.01044536,
+     "yaw_after_stop_rad": 0.00046808,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00454196,
+      0.05293093,
+      0.0035492
+     ],
+     "tilt_deg": 1.88350898,
+     "peak_Nm": 21.68714597,
+     "rms_max_Nm": 5.36555369,
+     "load_Nm2": 113.5343389,
+     "xy_after_stop_m": 0.00715597,
+     "yaw_after_stop_rad": 0.02910663,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00184255,
+      0.00118485,
+      0.05021956
+     ],
+     "tilt_deg": 1.10863635,
+     "peak_Nm": 17.96249849,
+     "rms_max_Nm": 3.17569083,
+     "load_Nm2": 69.01708367,
+     "xy_after_stop_m": 0.00359001,
+     "yaw_after_stop_rad": 0.02468761,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "case": [
+    0.3133,
+    1.0653,
+    -0.00384,
+    1,
+    0.9626,
+    0.8973
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.0500577,
+      -1.78e-05,
+      -0.00012164
+     ],
+     "tilt_deg": 0.20956346,
+     "peak_Nm": 8.88842511,
+     "rms_max_Nm": 4.54340038,
+     "load_Nm2": 74.56137744,
+     "xy_after_stop_m": 0.01019163,
+     "yaw_after_stop_rad": 0.00048673,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00035156,
+      0.04962983,
+      0.00057872
+     ],
+     "tilt_deg": 1.78340398,
+     "peak_Nm": 22.51860738,
+     "rms_max_Nm": 4.3725423,
+     "load_Nm2": 127.25075571,
+     "xy_after_stop_m": 0.01360862,
+     "yaw_after_stop_rad": 0.02942671,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      5.158e-05,
+      -0.00182791,
+      0.05339943
+     ],
+     "tilt_deg": 1.10413693,
+     "peak_Nm": 16.3319776,
+     "rms_max_Nm": 2.88737511,
+     "load_Nm2": 57.78566233,
+     "xy_after_stop_m": 0.00188352,
+     "yaw_after_stop_rad": 0.02609837,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "case": [
+    0.5213,
+    1.2712,
+    0.0083,
+    4,
+    0.9291,
+    0.4796
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05000829,
+      -2.54e-06,
+      -6.877e-05
+     ],
+     "tilt_deg": 0.25999911,
+     "peak_Nm": 9.34981373,
+     "rms_max_Nm": 4.70911885,
+     "load_Nm2": 75.37046934,
+     "xy_after_stop_m": 0.01049598,
+     "yaw_after_stop_rad": 0.00067746,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00013123,
+      0.04449658,
+      -0.01383719
+     ],
+     "tilt_deg": 2.11892931,
+     "peak_Nm": 19.5188608,
+     "rms_max_Nm": 4.91846086,
+     "load_Nm2": 100.59470704,
+     "xy_after_stop_m": 0.00591717,
+     "yaw_after_stop_rad": 0.01942911,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00433476,
+      -0.010138,
+      0.05459834
+     ],
+     "tilt_deg": 1.38047629,
+     "peak_Nm": 16.07263082,
+     "rms_max_Nm": 2.90478705,
+     "load_Nm2": 54.16895311,
+     "xy_after_stop_m": 0.00968399,
+     "yaw_after_stop_rad": 0.01975174,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "case": [
+    0.863,
+    0.7989,
+    -0.00529,
+    8,
+    0.963,
+    0.7218
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05012263,
+      -1.531e-05,
+      -9.717e-05
+     ],
+     "tilt_deg": 0.21084988,
+     "peak_Nm": 8.89251376,
+     "rms_max_Nm": 4.73317086,
+     "load_Nm2": 81.81424645,
+     "xy_after_stop_m": 0.01065915,
+     "yaw_after_stop_rad": 0.00042993,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      4.03e-05,
+      0.05017329,
+      0.00246161
+     ],
+     "tilt_deg": 1.78385461,
+     "peak_Nm": 19.41970596,
+     "rms_max_Nm": 4.76558552,
+     "load_Nm2": 110.4602434,
+     "xy_after_stop_m": 0.01175358,
+     "yaw_after_stop_rad": 0.04319845,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00025339,
+      -0.00074571,
+      0.05177586
+     ],
+     "tilt_deg": 1.05752511,
+     "peak_Nm": 16.14767339,
+     "rms_max_Nm": 3.06105863,
+     "load_Nm2": 64.71799958,
+     "xy_after_stop_m": 0.00458925,
+     "yaw_after_stop_rad": 0.02684381,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "case": [
+    0.8648,
+    1.2494,
+    0.00344,
+    1,
+    0.943,
+    0.7503
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05001197,
+      -7.5e-07,
+      -6.354e-05
+     ],
+     "tilt_deg": 0.24099761,
+     "peak_Nm": 9.41724118,
+     "rms_max_Nm": 4.77411871,
+     "load_Nm2": 78.78514151,
+     "xy_after_stop_m": 0.01037747,
+     "yaw_after_stop_rad": 0.0006418,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.0007609,
+      0.04305949,
+      -0.00917002
+     ],
+     "tilt_deg": 2.07031979,
+     "peak_Nm": 19.81404582,
+     "rms_max_Nm": 5.03244779,
+     "load_Nm2": 109.65932111,
+     "xy_after_stop_m": 0.00537935,
+     "yaw_after_stop_rad": 0.02295969,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00112638,
+      -0.01245628,
+      0.0549643
+     ],
+     "tilt_deg": 1.38651481,
+     "peak_Nm": 16.3363233,
+     "rms_max_Nm": 2.91512824,
+     "load_Nm2": 55.65621452,
+     "xy_after_stop_m": 0.00718439,
+     "yaw_after_stop_rad": 0.02190247,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "case": [
+    0.9397,
+    1.1531,
+    0.00244,
+    9,
+    0.9136,
+    0.497
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05002979,
+      -4.11e-06,
+      -7.794e-05
+     ],
+     "tilt_deg": 0.2571153,
+     "peak_Nm": 9.38549683,
+     "rms_max_Nm": 4.70624146,
+     "load_Nm2": 77.86088152,
+     "xy_after_stop_m": 0.01089011,
+     "yaw_after_stop_rad": 0.00064151,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00075318,
+      0.04736385,
+      -0.01204305
+     ],
+     "tilt_deg": 2.12361707,
+     "peak_Nm": 19.18427381,
+     "rms_max_Nm": 4.824708,
+     "load_Nm2": 91.71322761,
+     "xy_after_stop_m": 0.004747,
+     "yaw_after_stop_rad": 0.02723016,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00415307,
+      -0.00866802,
+      0.05427724
+     ],
+     "tilt_deg": 1.36227777,
+     "peak_Nm": 15.95736127,
+     "rms_max_Nm": 2.96109604,
+     "load_Nm2": 58.18243494,
+     "xy_after_stop_m": 0.01008506,
+     "yaw_after_stop_rad": 0.02184158,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "case": [
+    0.9113,
+    0.8638,
+    -0.00472,
+    3,
+    0.9864,
+    0.6512
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05010652,
+      -1.579e-05,
+      -0.0001144
+     ],
+     "tilt_deg": 0.21046138,
+     "peak_Nm": 8.9447668,
+     "rms_max_Nm": 4.78794541,
+     "load_Nm2": 83.11761025,
+     "xy_after_stop_m": 0.0103418,
+     "yaw_after_stop_rad": 0.00045027,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00031035,
+      0.05058695,
+      0.00199289
+     ],
+     "tilt_deg": 1.75919619,
+     "peak_Nm": 22.14672631,
+     "rms_max_Nm": 4.49167996,
+     "load_Nm2": 131.01422426,
+     "xy_after_stop_m": 0.0085739,
+     "yaw_after_stop_rad": 0.02505476,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      0.00054722,
+      -0.00142346,
+      0.05214527
+     ],
+     "tilt_deg": 0.99760052,
+     "peak_Nm": 16.62920721,
+     "rms_max_Nm": 2.9955179,
+     "load_Nm2": 60.9864957,
+     "xy_after_stop_m": 0.00209611,
+     "yaw_after_stop_rad": 0.02578842,
+     "last_mode": 3
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "case": [
+    0.0926,
+    1.2986,
+    -0.00483,
+    3,
+    0.9762,
+    0.858
+   ],
+   "filtered": [
+    {
+     "steady_twist": [
+      0.05000851,
+      -4.77e-06,
+      -7.071e-05
+     ],
+     "tilt_deg": 0.20731902,
+     "peak_Nm": 9.00644748,
+     "rms_max_Nm": 4.49673801,
+     "load_Nm2": 71.95562544,
+     "xy_after_stop_m": 0.01020558,
+     "yaw_after_stop_rad": 0.00048564,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00032589,
+      0.04944149,
+      -0.00049912
+     ],
+     "tilt_deg": 1.89107817,
+     "peak_Nm": 20.02171595,
+     "rms_max_Nm": 4.7500855,
+     "load_Nm2": 115.6902568,
+     "xy_after_stop_m": 0.00706716,
+     "yaw_after_stop_rad": 0.0245431,
+     "last_mode": 3
+    },
+    {
+     "steady_twist": [
+      -0.00131317,
+      -0.00189375,
+      0.05309271
+     ],
+     "tilt_deg": 1.26144834,
+     "peak_Nm": 16.64314857,
+     "rms_max_Nm": 2.88466409,
+     "load_Nm2": 54.94023272,
+     "xy_after_stop_m": 0.0022986,
+     "yaw_after_stop_rad": 0.02638873,
+     "last_mode": 3
+    }
+   ]
+  }
+ ]
+}
